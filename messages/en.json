@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Home",
+    "rooms": "Our Rooms",
+    "bozcaada": "Bozcaada",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "reserve": "Book Now"
+  },
+  "hero": {
+    "badge": "Boutique Hotel in Bozcaada",
+    "title": "By the Sea,",
+    "titleHighlight": "A Place of Peace",
+    "subtitle": "Since 2009 we've been sharing the unique beauty of Bozcaada with our guests. Stay with the warmth of family hospitality, breathing the sea air.",
+    "cta_whatsapp": "WhatsApp Us",
+    "cta_call": "Call Now",
+    "scroll": "Discover"
+  },
+  "features": {
+    "eyebrow": "Why Us",
+    "title": "Why Alesta?",
+    "subtitle": "In the heart of Bozcaada, steps from the sea, feel the warmth of our family-run hotel.",
+    "sea": {
+      "title": "Steps from the Sea",
+      "desc": "Walking distance to the island's finest beaches"
+    },
+    "breakfast": {
+      "title": "Home-Made Breakfast",
+      "desc": "Fresh, homemade Bozcaada flavors every morning"
+    },
+    "garden": {
+      "title": "Garden & Terrace",
+      "desc": "Private spaces where you can watch the sunset"
+    },
+    "family": {
+      "title": "Family Business",
+      "desc": "Serving with the same love and care since 2009"
+    }
+  },
+  "rooms": {
+    "title": "Our Rooms",
+    "subtitle": "9 uniquely decorated rooms, each carrying the spirit of Bozcaada, await you.",
+    "viewAll": "View All Rooms",
+    "viewDetail": "View Details",
+    "capacity": "guests",
+    "features": "Amenities",
+    "reserve": "Inquire About This Room",
+    "pageTitle": "Our Rooms",
+    "pageSubtitle": "Choose the room that suits you best from our 9 unique rooms. All include breakfast, private bathroom, and air conditioning."
+  },
+  "bozcaada": {
+    "eyebrow": "Discover the Island",
+    "title": "Discover Bozcaada",
+    "subtitle": "The pearl of the Aegean, Bozcaada will enchant you with its vineyards, beaches, and historic castle.",
+    "badge": "Pearl of Çanakkale",
+    "description": "This magical island on Turkey's Aegean coast offers a different beauty in every season — vine terraces, crystal-clear waters, a historic castle, and fragrant streets. Bozcaada is not just a holiday destination; it's an experience to be lived.",
+    "points": {
+      "beaches": "Crystal-Clear Beaches",
+      "vineyard": "Vineyards & Wine",
+      "castle": "Historic Castle",
+      "village": "Greek Village Texture"
+    },
+    "explore": "Explore More",
+    "pageTitle": "Bozcaada",
+    "pageSubtitle": "Things to do, places to see, and local flavors on the Aegean's tranquil gem"
+  },
+  "testimonials": {
+    "eyebrow": "Guest Reviews",
+    "title": "What Our Guests Say",
+    "subtitle": "Selected highlights from hundreds of guest experiences — TripAdvisor and Google reviews."
+  },
+  "cta": {
+    "badge": "Get in Touch",
+    "title": "Contact Us for Reservations",
+    "subtitle": "For the fastest response, message us on WhatsApp or give us a call.",
+    "whatsapp": "Message on WhatsApp",
+    "call": "Phone: +90 (286) 697 86 85",
+    "mobile": "Mobile: +90 (536) 317 92 75",
+    "trust1": "Free Cancellation",
+    "trust2": "Best Price Guarantee",
+    "trust3": "Quick Response"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Moments from Alesta Hotel — rooms, garden, and Bozcaada views"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in touch for reservations and information",
+    "address": "Address",
+    "phone": "Phone",
+    "hours": "Opening Hours",
+    "hoursValue": "Every day 08:00 – 22:00",
+    "form": {
+      "title": "Send a Message",
+      "name": "Your Name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "dates": "Estimated Dates",
+      "message": "Your Message",
+      "send": "Send",
+      "sending": "Sending...",
+      "success": "Your message has been sent! We'll get back to you shortly.",
+      "error": "Something went wrong. Please contact us by phone or WhatsApp."
+    }
+  },
+  "footer": {
+    "description": "In the heart of Bozcaada, close to the sea — we are delighted to welcome you at our family hotel.",
+    "links": "Quick Links",
+    "legal": "© 2024 Alesta Hotel Bozcaada. All rights reserved.",
+    "address": "Alay Bey Mah., Doğan Öz Cad. No:23, Bozcaada 17680"
+  }
+}

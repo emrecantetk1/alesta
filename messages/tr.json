@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "rooms": "Odalarımız",
+    "bozcaada": "Bozcaada",
+    "gallery": "Galeri",
+    "contact": "İletişim",
+    "reserve": "Rezervasyon"
+  },
+  "hero": {
+    "badge": "Bozcaada'da Butik Otel",
+    "title": "Denizin Kıyısında",
+    "titleHighlight": "Huzurun Adresi",
+    "subtitle": "2009'dan beri Bozcaada'nın eşsiz güzelliğini misafirlerimizle paylaşıyoruz. Aile sıcaklığında, denizin nefesini hissederek konaklayın.",
+    "cta_whatsapp": "WhatsApp'tan Yaz",
+    "cta_call": "Hemen Ara",
+    "scroll": "Keşfet"
+  },
+  "features": {
+    "eyebrow": "Neden Biz",
+    "title": "Neden Alesta?",
+    "subtitle": "Bozcaada'nın kalbinde, denize birkaç adım mesafede, aile işletmemizin sıcaklığını hissederek konaklayın.",
+    "sea": {
+      "title": "Denize Yakın",
+      "desc": "Adanın en güzel plajlarına yürüme mesafesinde"
+    },
+    "breakfast": {
+      "title": "Ev Yapımı Kahvaltı",
+      "desc": "Her sabah taze, ev yapımı Bozcaada lezzetleri"
+    },
+    "garden": {
+      "title": "Bahçe & Teras",
+      "desc": "Gün batımını seyredebileceğiniz özel alanlar"
+    },
+    "family": {
+      "title": "Aile İşletmesi",
+      "desc": "2009'dan beri aynı sevgi ve özenle hizmet"
+    }
+  },
+  "rooms": {
+    "title": "Odalarımız",
+    "subtitle": "Her biri Bozcaada'nın ruhunu taşıyan, özenle dekore edilmiş 9 eşsiz odamız sizi bekliyor.",
+    "viewAll": "Tüm Odaları Gör",
+    "viewDetail": "Detayları Gör",
+    "capacity": "kişi",
+    "features": "Özellikler",
+    "reserve": "Bu Oda İçin Yaz",
+    "pageTitle": "Odalarımız",
+    "pageSubtitle": "9 eşsiz odamızdan size en uygun olanı seçin. Hepsi kahvaltı dahil, özel banyo ve klima ile donatılmıştır."
+  },
+  "bozcaada": {
+    "eyebrow": "Adayı Keşfet",
+    "title": "Bozcaada'yı Keşfedin",
+    "subtitle": "Ege'nin incisi Bozcaada, bağları, plajları ve tarihi kalesiyle sizi büyüleyecek.",
+    "badge": "Çanakkale'nin İncisi",
+    "description": "Türkiye'nin Ege kıyısındaki bu büyülü ada; asma bağları, berrak suları, tarihi kalesi ve mis gibi kokan sokaklarıyla her mevsim farklı bir güzellik sunar. Bozcaada sadece bir tatil destinasyonu değil, yaşanacak bir deneyimdir.",
+    "points": {
+      "beaches": "Berrak Plajlar",
+      "vineyard": "Üzüm Bağları & Şarap",
+      "castle": "Tarihi Kale",
+      "village": "Rum Köy Dokusu"
+    },
+    "explore": "Daha Fazla Keşfet",
+    "pageTitle": "Bozcaada",
+    "pageSubtitle": "Ege'nin sakin incisinde yapılacaklar, görülecek yerler ve yerel lezzetler"
+  },
+  "testimonials": {
+    "eyebrow": "Misafir Yorumları",
+    "title": "Misafirlerimiz Ne Diyor?",
+    "subtitle": "Yüzlerce misafirimizin deneyiminden seçmeler — TripAdvisor ve Google yorumları."
+  },
+  "cta": {
+    "badge": "Hemen Ulaşın",
+    "title": "Rezervasyon İçin Bize Ulaşın",
+    "subtitle": "En hızlı yanıt için WhatsApp'tan yazın ya da telefonla arayın.",
+    "whatsapp": "WhatsApp'tan Yaz",
+    "call": "Telefon: (0286) 697 86 85",
+    "mobile": "GSM: (0536) 317 92 75",
+    "trust1": "Ücretsiz İptal",
+    "trust2": "En İyi Fiyat Garantisi",
+    "trust3": "Hızlı Yanıt"
+  },
+  "gallery": {
+    "title": "Galeri",
+    "subtitle": "Alesta Otel'den kareler — odalar, bahçe ve Bozcaada manzaraları"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Rezervasyon ve bilgi için bize ulaşın",
+    "address": "Adres",
+    "phone": "Telefon",
+    "hours": "Çalışma Saatleri",
+    "hoursValue": "Her gün 08:00 – 22:00",
+    "form": {
+      "title": "Mesaj Gönderin",
+      "name": "Adınız",
+      "email": "E-posta",
+      "phone": "Telefon (opsiyonel)",
+      "dates": "Tahmini Tarihler",
+      "message": "Mesajınız",
+      "send": "Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Mesajınız iletildi! En kısa sürede dönüş yapacağız.",
+      "error": "Bir sorun oluştu. Lütfen telefon veya WhatsApp ile ulaşın."
+    }
+  },
+  "footer": {
+    "description": "Bozcaada'nın kalbinde, denize yakın aile işletmemizde sizi ağırlamaktan mutluluk duyarız.",
+    "links": "Hızlı Bağlantılar",
+    "legal": "© 2024 Alesta Otel Bozcaada. Tüm hakları saklıdır.",
+    "address": "Alay Bey Mah., Doğan Öz Cad. No:23, Bozcaada 17680"
+  }
+}
